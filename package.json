@@ -10,6 +10,7 @@
     "convex:jambase:status": "convex run jambase:getOutsideLandsImportStatus",
     "convex:jambase:lineup": "convex run jambase:getOutsideLandsEditionLineup '{}'",
     "build": "next build --webpack",
+    "sites:build": "node build/sites-static-build.mjs",
     "start": "next start",
     "lint": "eslint .",
     "test": "node --test tests/*.test.ts"
