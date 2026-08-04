@@ -4,9 +4,11 @@ import { resolve } from "node:path";
 
 const root = process.cwd();
 const nextBin = resolve(root, "node_modules", "next", "dist", "bin", "next");
+const nextOutput = resolve(root, ".next");
 const output = resolve(root, "out");
 const dist = resolve(root, "dist");
 
+await rm(nextOutput, { recursive: true, force: true });
 await rm(output, { recursive: true, force: true });
 await rm(dist, { recursive: true, force: true });
 

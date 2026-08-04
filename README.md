@@ -12,7 +12,7 @@ The current build uses a deterministic local planning engine, Convex for reactiv
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npx convex dev
 ```
 
@@ -27,10 +27,10 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Validate
 
 ```bash
-npm run lint
-npm test
-npm run build
+npm run check
 ```
+
+`npm run check` runs lint, TypeScript validation, all unit tests, and the production build in the same order used for pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for the complete development workflow.
 
 ## Included demo flows
 
@@ -113,3 +113,6 @@ The Outside Lands demo facts live in `lib/festival-seed.ts`: set times, stage co
 4. OpenAI structured preference interpretation and explanation copy
 
 See [the project design document](docs/design.md) for the complete product and technical design.
+Use the [professionalization roadmap](docs/professionalization-roadmap.md) to evolve the hackathon prototype module by module into a production-ready portfolio project.
+
+Project governance and history are documented in [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CHANGELOG.md](CHANGELOG.md), and [the prototype baseline record](docs/baselines/prototype-v0.1.0.md).
