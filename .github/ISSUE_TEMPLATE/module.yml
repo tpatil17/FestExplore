@@ -1,0 +1,63 @@
+name: Project module
+description: Plan one bounded professionalization-roadmap module
+title: "[Module] "
+body:
+  - type: input
+    id: module
+    attributes:
+      label: Roadmap module
+      description: Name and number from docs/professionalization-roadmap.md
+      placeholder: "Module 0 — Baseline and engineering workflow"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: User and engineering goal
+      description: State the outcome, not the implementation steps.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope boundaries
+      description: List what is included and explicitly excluded.
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: invariants
+    attributes:
+      label: Invariants and risks
+      description: Record behavior that must remain true and the main failure risks.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Use observable, testable checklist items.
+      placeholder: |
+        - [ ] ...
+        - [ ] npm run check passes
+    validations:
+      required: true
+  - type: textarea
+    id: learning
+    attributes:
+      label: Learning goals
+      description: What should the contributor be able to explain after completing this module?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Recruiter-facing evidence
+      description: Name the artifact, measurement, demo, or decision record this module will produce.
+    validations:
+      required: true
